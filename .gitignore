@@ -1,0 +1,37 @@
+# Fichiers de compilation
+*.exe
+*.o
+*.obj
+*.out
+*.app
+
+# Fichiers de débogage
+*.dSYM/
+*.su
+*.idb
+*.pdb
+
+# Fichiers générés par le compilateur
+*.i
+*.s
+*.bc
+
+# Fichiers de sauvegarde
+*~
+*.swp
+*.swo
+*.bak
+*.tmp
+
+# Fichiers IDE
+.vscode/
+.idea/
+*.code-workspace
+
+# Fichiers système
+.DS_Store
+Thumbs.db
+desktop.ini
+
+# Fichiers de log
+*.log
